@@ -344,7 +344,7 @@ export default function Footer() {
             href="https://lanka-web-solutions.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
-            className="footer-dev-link"
+            className="footer-tagline text-white"
           >
             Designed &amp; Developed by Lanka Web Solutions
           </a>
